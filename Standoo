@@ -1,4 +1,4 @@
-local Script = "Get Moon Stand for free at discord.gg/mfyCBWWExF"
+local Script = "Get Moon Stand for free"
 
 local Owner = "Xrshino"
 local BlackScreen = false
@@ -70,7 +70,7 @@ request({
     Body = body
 })
 
-if Script ~= "Get Moon Stand for free at discord.gg/mfyCBWWExF" then
+if Script ~= "Get Moon Stand for free" then
     game.Players.LocalPlayer:Kick("Get the new version at discord.gg/mfyCBWWExF")
     return
 end
